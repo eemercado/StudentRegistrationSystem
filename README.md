@@ -1,3 +1,3 @@
 # Student Registration System
 
-First Project
+This system allows students to register for courses online, HELLO WORLD!
